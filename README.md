@@ -35,9 +35,3 @@ Ambos devem retornar HTTP 202 Accepted (corpo vazio). A validação é assíncro
 Matrícula do aluno João da Silva (RA: 123456) processada com status SUCESSO.
 Matrícula do aluno João da Silva (RA: 123456) processada com status FALHA.
 ```
-
-## Evidências para entrega
-
-Capture o Postman com o JSON válido e HTTP 202, o JSON inválido e HTTP 202, e o terminal com os dois resultados. Não exponha a URI ou senha. As filas podem aparecer vazias no painel porque os consumidores retiram as mensagens rapidamente.
-
-Os testes unitários usam um RabbitTemplate simulado, sem conexão externa. O fluxo real precisa ser testado com o CloudAMQP do professor. Os exemplos de saída acima são esperados, não evidências de execução.
