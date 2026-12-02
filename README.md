@@ -16,19 +16,6 @@ mvn spring-boot:run
 
 Substitua os valores pelos dados reais. A URI deve incluir usuário, senha, host, porta (se fornecida) e virtual host. Não publique credenciais. O RA da variável identifica suas filas, não necessariamente o estudante do JSON. A exchange e as filas não são declaradas pela aplicação.
 
-## Testar no Postman
-
-POST http://localhost:8080/matriculas — Body > raw > JSON.
-
-Caso válido:
-```json
-{"ra":"123456","nome":"João da Silva","curso":"Engenharia de Software"}
-```
-Caso inválido:
-```json
-{"ra":"123456","nome":"João da Silva","curso":""}
-```
-
 Ambos devem retornar HTTP 202 Accepted (corpo vazio). A validação é assíncrona; o resultado esperado aparece no console:
 
 ```
