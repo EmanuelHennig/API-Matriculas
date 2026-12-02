@@ -10,6 +10,5 @@ Abra a pasta que contém o pom.xml no VS Code. No terminal:
 ```powershell
 $env:ALUNO_RA = 'SEU_RA'
 $env:CLOUDAMQP_URL = 'URI_AMQP_OU_AMQPS_DO_MOODLE'
-mvn clean test
 mvn spring-boot:run
 ```
