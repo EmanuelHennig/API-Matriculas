@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: t3-cloudamqp-config
+  rabbitmq:
+    host: leopard.lmq.cloudamqp.com
+    username: prlzqpwp
+    password: ${CLOUDAMQP_PASSWORD}
+    port: 5672
+    virtual-host: prlzqpwp
+    dynamic: false
+
+server:
+  port: 8080
+
+matricula:
+  exchange: matricula.direct
+  fila-solicitacoes: aluno.${ALUNO_RA}.matriculas.solicitadas
+  fila-resultados: aluno.${ALUNO_RA}.matriculas.resultado
+  routing-solicitacoes: ${ALUNO_RA}.solicitadas
+  routing-resultados: ${ALUNO_RA}.resultado
