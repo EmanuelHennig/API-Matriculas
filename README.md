@@ -1,6 +1,6 @@
 # Trabalho Prático 3 — Matrículas
 
-API REST com Spring Boot 2.7.18, Java 8 e RabbitMQ. A versão foi escolhida para compatibilidade com Java 8 (linha legada, adequada ao exercício, não recomendada para novos sistemas de produção).
+API REST com Spring Boot 2.7.18, Java 8 e RabbitMQ.
 
 ## Executar no Windows (PowerShell)
 
@@ -12,13 +12,4 @@ $env:ALUNO_RA = 'SEU_RA'
 $env:CLOUDAMQP_URL = 'URI_AMQP_OU_AMQPS_DO_MOODLE'
 mvn clean test
 mvn spring-boot:run
-```
-
-Substitua os valores pelos dados reais. A URI deve incluir usuário, senha, host, porta (se fornecida) e virtual host. Não publique credenciais. O RA da variável identifica suas filas, não necessariamente o estudante do JSON. A exchange e as filas não são declaradas pela aplicação.
-
-Ambos devem retornar HTTP 202 Accepted (corpo vazio). A validação é assíncrona; o resultado esperado aparece no console:
-
-```
-Matrícula do aluno João da Silva (RA: 123456) processada com status SUCESSO.
-Matrícula do aluno João da Silva (RA: 123456) processada com status FALHA.
 ```
