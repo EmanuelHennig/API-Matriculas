@@ -2,7 +2,7 @@
 
 API REST com Spring Boot 2.7.18, Java 8 e RabbitMQ.
 
-## Executar no Windows (PowerShell)
+## Executar no Terminal
 
 Instale Java e Maven e confirme com `java -version` e `mvn -version`.
 Abra a pasta que contém o pom.xml no VS Code. No terminal:
