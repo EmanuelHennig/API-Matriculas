@@ -2,6 +2,8 @@
 
 API REST com Spring Boot 2.7.18, Java 8 e RabbitMQ.
 
+Alunos: Emanuel de Souza Hennig e Guilherme Lago
+
 ## Executar no Terminal
 
 Instale Java e Maven e confirme com `java -version` e `mvn -version`.
